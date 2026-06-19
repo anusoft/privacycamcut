@@ -17,7 +17,7 @@
 <main><div class="wrap">
   <p class="nav"><a href="index.html">&larr; Home</a><a href="terms.html">Terms of Service</a></p>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: 14 June 2026</p>
+  <p class="updated">Last updated: 19 June 2026</p>
 
   <p>PrivacyCamCut ("the app") is designed to protect privacy, starting with your own.
   This policy explains what the app does with your data. The short version: the app
@@ -39,11 +39,30 @@
     <li><strong>Photo library</strong> — the app reads a video only when you pick one to
       edit, and writes a video only when you choose to save a redacted export.</li>
     <li><strong>Face detection</strong> — performed on device to locate faces for
-      redaction. Faces are never stored as identities and never leave your device.</li>
+      redaction (see <a href="#face-data">Face data</a> below).</li>
     <li><strong>Text recognition (OCR)</strong> — performed on device so you can redact
       phone numbers, addresses, and other text. Recognized text is never logged,
       exported, or transmitted.</li>
   </ul>
+
+  <h2 id="face-data">Face data</h2>
+  <div class="card">
+    <p>PrivacyCamCut detects faces <strong>on your device</strong> (using Apple's Vision
+    framework) so it can blur or mask them. This detection is transient and is never
+    stored.</p>
+    <p>If you choose to register a face (the "People" / "Register a face" feature), the
+    app creates an on-device <strong>face print</strong> — a numeric Vision feature-print,
+    <strong>not a photo or image of your face</strong>. The app stores only this numeric
+    feature-print, the name you type, and the redaction preference you select. No face
+    photo, crop, thumbnail, or raw frame is ever stored.</p>
+    <p>Face prints are used <strong>only on your device</strong> to recognize that person
+    again and apply the redaction you selected. They are <strong>never uploaded and never
+    shared</strong> with us or any third party, are <strong>excluded from device and
+    iCloud backups</strong>, and are <strong>deleted</strong> when you forget the face or
+    delete the app. We (the developer) never receive any face data, and face prints are
+    never used for identification, advertising, analytics, or any purpose other than the
+    on-device redaction you choose.</p>
+  </div>
 
   <h2>Live streaming</h2>
   <p>If you start a live stream, the app sends your <em>already-redacted</em> video and
@@ -51,7 +70,7 @@
   enter. That destination is operated by you or a third party of your choosing, and is
   subject to that provider's own privacy practices. The app does not route your stream
   through any server operated by the developer. Stream keys you enter are stored only in
-  the iOS Keychain on your device and are never logged, exported, or shown again.</p>
+  the Keychain on your device and are never logged, exported, or shown again.</p>
 
   <h2>Data sharing &amp; third parties</h2>
   <p>We do not share data with anyone, because we do not collect any. The app contains
@@ -61,9 +80,10 @@
   <p>The app does not collect data from anyone, including children.</p>
 
   <h2>Your control</h2>
-  <p>You can revoke camera, microphone, or photo access at any time in the iOS Settings
-  app. Videos you create stay on your device unless you choose to save, share, or
-  stream them.</p>
+  <p>You can revoke camera, microphone, or photo access at any time in Settings
+  (iPhone/iPad) or System Settings (Mac). Registered faces can be removed at any time
+  with "Forget this face" inside the app. Videos you create stay on your device unless
+  you choose to save, share, or stream them.</p>
 
   <h2>Changes to this policy</h2>
   <p>If this policy changes, the updated version will be posted on this page with a new
